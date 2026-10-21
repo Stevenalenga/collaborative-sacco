@@ -28,7 +28,7 @@ export function Logo({
     >
       <Image
         src="/sacco-logo.webp"
-        alt="Collaborative SACCO — Your financial inclusion partner"
+        alt="Collaborative Sacco — Your financial inclusion partner"
         width={640}
         height={280}
         className={cn("w-auto object-contain", heights[size])}

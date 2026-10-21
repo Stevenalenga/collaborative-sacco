@@ -1,4 +1,4 @@
-# Collaborative SACCO
+# Collaborative Sacco
 
 Frontend website for **Collaborative SACCO** — a financial cooperative for childcare workers, centres, and entrepreneurs.
 

@@ -1,7 +1,9 @@
 export const org = {
   name: "Collaborative SACCO",
   shortName: "Collaborative SACCO",
-  legalName: "Collaborative SACCO",
+  legalName: "Collaborative SACCO Cooperative Society",
+  parent: "Collaborative Action for Childcare",
+  founder: "the childcare community",
   tagline: "Save. Grow. Thrive. Together.",
   heroLine: "Building Financial Security for the Childcare Sector",
   description:

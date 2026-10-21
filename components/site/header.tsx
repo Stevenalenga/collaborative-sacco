@@ -109,10 +109,10 @@ export function SiteHeader() {
               ))}
             </nav>
             <div className="mt-4 grid gap-2">
-              <Link href="/login" className={buttonVariants({ variant: "outline" })}>
+              <Link href="/login" onClick={() => setOpen(false)} className={buttonVariants({ variant: "outline" })}>
                 Member login
               </Link>
-              <Link href="/join" className={cn(buttonVariants(), "whitespace-nowrap text-center")}>
+              <Link href="/join" onClick={() => setOpen(false)} className={cn(buttonVariants(), "whitespace-nowrap text-center")}>
                 Join Collaborative SACCO
               </Link>
             </div>

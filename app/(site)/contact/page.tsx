@@ -10,7 +10,7 @@ export default function ContactPage() {
     <>
       <PageHero
         kicker="Contact"
-        title="Talk to the Collaborative SACCO team"
+        title="Talk to the Collaborative Sacco team"
         body="Questions about membership, products, or partnership? Send a message. This form is frontend-only for now — it will not email a backend."
       />
 

@@ -12,7 +12,7 @@ export default function MembershipPage() {
     <>
       <PageHero
         kicker="Membership"
-        title="Who can join Collaborative SACCO"
+        title="Who can join Collaborative Sacco"
         body="If you work in, own, or support childcare, there is a membership path for you — with products that match your role in the ecosystem."
       />
 

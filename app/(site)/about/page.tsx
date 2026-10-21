@@ -20,10 +20,10 @@ export default function AboutPage() {
             <p className="text-xs font-semibold uppercase tracking-[0.18em] text-teal">Who we are</p>
             <h2 className="font-display mt-3 text-3xl text-navy">A member-owned cooperative for the childcare sector</h2>
             <p className="mt-4 leading-7 text-muted">
-              Collaborative SACCO is a savings and credit cooperative built for caregivers, childcare workers, centres, and entrepreneurs. Members save together, access affordable credit, and share in the cooperative’s performance.
+              Collaborative SACCO is a savings and credit cooperative built for caregivers, childcare workers, centres, and entrepreneurs. Members save together, access affordable credit, and share in the cooperative&apos;s performance.
             </p>
             <p className="mt-4 leading-7 text-muted">
-              The cooperative is member-owned. Members buy shares, save regularly, guarantee one another, and share in the SACCO’s performance through dividends and affordable credit.
+              The cooperative is member-owned. Members buy shares, save regularly, guarantee one another, and share in the SACCO&apos;s performance through dividends and affordable credit.
             </p>
           </div>
           <div className="grid gap-4">
