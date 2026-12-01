@@ -20,8 +20,12 @@ export const metadata: Metadata = {
   },
   description: org.description,
   icons: {
-    icon: "/sacco-logo.webp",
-    apple: "/sacco-logo.webp",
+    icon: [
+      { url: "/favicon.ico", sizes: "48x48" },
+      { url: "/icon.svg", type: "image/svg+xml" },
+      { url: "/icon.png", type: "image/png", sizes: "512x512" },
+    ],
+    apple: [{ url: "/apple-touch-icon.png", sizes: "180x180" }],
   },
 };
 
